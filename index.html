@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pooja Wears | Everyday Comfort, Every Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">PW</span><span>POOJA <b>WEARS</b><small>COMFORT • STYLE • EVERYDAY</small></span></a>
+  <button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+  <nav class="nav"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy"><p class="eyebrow">A LITTLE COMFORT GOES A LONG WAY</p>
+    <h1>Feel good.<br><em>Every day.</em></h1>
+    <p class="hero-text">Discover everyday essentials and innerwear collections at Pooja Wears. Browse our catalogue and ask us about styles, sizes and availability.</p>
+    <a class="primary-btn" href="#collections">Explore collections <span>↗</span></a>
+  </div>
+  <div class="hero-art"><div class="art-circle"></div><div class="art-card"><span>POOJA</span><strong>WEARS</strong><small>YOUR EVERYDAY COMFORT STORE</small></div><div class="flower">✿</div></div>
+</section>
+<section class="intro"><p class="eyebrow">WELCOME TO POOJA WEARS</p><h2>Comfort is always in style.</h2><p>Explore a thoughtfully selected range of innerwear and everyday wear. Our catalogue is a starting point—please contact the shop to confirm current designs, sizes and availability.</p></section>
+<section class="collections" id="collections">
+ <div class="section-head"><div><p class="eyebrow">BROWSE THE RANGE</p><h2>Our collections</h2></div><p class="muted">A simple catalogue to help you discover what you need.</p></div>
+ <div class="category-grid">
+  <article class="category"><div class="category-art art-one"><span>01</span><b>W</b></div><div><h3>Women's Innerwear</h3><p>Regular, padded, seamless and everyday bra styles.</p><a href="#featured">Explore styles ↗</a></div></article>
+  <article class="category"><div class="category-art art-two"><span>02</span><b>♡</b></div><div><h3>Sports & Comfort</h3><p>Sports bras, camisoles and comfortable essentials.</p><a href="#featured">Explore styles ↗</a></div></article>
+  <article class="category"><div class="category-art art-three"><span>03</span><b>✿</b></div><div><h3>Everyday Essentials</h3><p>Browse selected designs and ask about available options.</p><a href="#contact">Enquire now ↗</a></div></article>
+ </div>
+</section>
+<section class="featured" id="featured"><div class="section-head"><div><p class="eyebrow">CATALOGUE HIGHLIGHTS</p><h2>Find your everyday fit</h2></div><p class="muted">Examples of styles shown in our supplier catalogues.</p></div>
+ <div class="product-grid">
+  <article class="product"><div class="product-visual visual-a"><span>01 / CLASSIC</span><b>Regular Bra</b></div><div class="product-info"><h3>Regular & Padded Bras</h3><p>Everyday styles in different designs.</p><button onclick="enquire('Regular & Padded Bras')">Ask about this style ↗</button></div></article>
+  <article class="product"><div class="product-visual visual-b"><span>02 / SMOOTH</span><b>Seamless</b></div><div class="product-info"><h3>Seamless Bras</h3><p>Seamless and padded seamless styles.</p><button onclick="enquire('Seamless Bras')">Ask about this style ↗</button></div></article>
+  <article class="product"><div class="product-visual visual-c"><span>03 / ACTIVE</span><b>Move Easy</b></div><div class="product-info"><h3>Sports Bras & Camisoles</h3><p>Comfort-focused options for daily wear.</p><button onclick="enquire('Sports Bras and Camisoles')">Ask about this style ↗</button></div></article>
+ </div>
+ <p class="notice">Product pictures, exact sizes, colours and stock status can be added after the shop confirms the current items. No prices or online checkout are shown on this catalogue website.</p>
+</section>
+<section class="about" id="about"><div class="about-badge">PW</div><div><p class="eyebrow">A LOCAL RETAIL STORE</p><h2>About Pooja Wears</h2><p>Pooja Wears is a family retail shop focused on clothing and innerwear essentials. This website is designed as a simple digital catalogue so visitors can explore selected product categories and contact the shop for further details.</p><p class="muted">We recommend confirming product availability and sizing directly with the shop before visiting.</p></div></section>
+<section class="contact" id="contact"><p class="eyebrow">WE'RE HERE TO HELP</p><h2>Need help choosing?</h2><p>Send us a message to ask about a product, size, colour or current availability.</p>
+ <div class="contact-actions"><a class="contact-btn" href="https://wa.me/919039113488?text=Hello%20Mrs%20Pooja%2C%20I%20am%20enquiring%20about%20Pooja%20Wears." target="_blank" rel="noopener">WhatsApp Mrs Pooja <span>↗</span></a><a class="contact-btn secondary" href="https://wa.me/919827646410?text=Hello%20Mr%20Hemant%2C%20I%20am%20enquiring%20about%20Pooja%20Wears." target="_blank" rel="noopener">WhatsApp Mr Hemant <span>↗</span></a></div>
+ <p class="contact-note">For product enquiries, mention the style you're interested in. The shop can confirm current availability.</p>
+</section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">PW</span><span>POOJA <b>WEARS</b><small>COMFORT • STYLE • EVERYDAY</small></span></a><p>© 2026 Pooja Wears · Catalogue website project</p></footer>
+<script src="script.js"></script>
+</body></html>
