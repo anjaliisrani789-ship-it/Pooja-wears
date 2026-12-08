@@ -1,18 +1,31 @@
-# Pooja Wears Catalogue Website
+
+
+# Pooja Wears
+
+A simple and responsive catalogue website for Pooja Wears.
 
 A responsive, student project catalogue website built with HTML, CSS and JavaScript.
+
+## About
+The website helps customers explore the product categories showcased by the shop and contact the store for product enquiries.
+
+## Features
+- Product collections
+- Catalogue highlights
+- WhatsApp enquiry links
+- Responsive design
+- About and Contact sections
 
 ## Files
 - `index.html` — website structure
 - `style.css` — rose and cream visual theme
 - `script.js` — WhatsApp product enquiry interaction
 
-## Publish with GitHub Pages
-1. Create a public GitHub repository named `pooja-wears`.
-2. Upload all three files to the repository root.
-3. Open Settings → Pages.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Select `main` and `/ (root)`, then Save.
-6. Wait for the published link to appear.
+## Technologies
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
 
-The site is a catalogue prototype. Confirm actual products, availability, shop address and business permission before treating it as a live business listing.
+## Live Website
+https://anjaliisrani789-ship-it.github.io/Pooja-wears/
